@@ -29,4 +29,4 @@ Next steps:
 **Technologies:** Python, Discord.py, SQLAlchemy, SQLite, Git, GitHub
 
 🔗 [View the main collaborative repository !](https://github.com/HackTheWorld-Team/bot-ds)
-> This repository documents my personal contributions. The source code is maintained in the main collaborative repository linked above.
+> This repository documents my personal contributions. The source code is maintained in the main collaborative repository linked above. ;)
